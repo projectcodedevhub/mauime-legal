@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MauiMe – Kasutustingimused</title>
+<style>
+  :root { color-scheme: light dark; --text: #1f1f22; --muted: #66666d; --rule: #dcdce0; --bg: #fff;
+    --band: #f6f5f3; --accent: #9c1650; }
+  @media (prefers-color-scheme: dark) { :root { --text: #ececee; --muted: #a3a3ab; --rule: #34343a;
+    --bg: #141416; --band: #1c1c1f; --accent: #f08cb4; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.65 "Iowan Old Style", "Palatino Linotype", Palatino, Charter, Georgia, "Times New Roman", serif; }
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  header { background: var(--band); border-bottom: 1px solid var(--rule); }
+  .bar { max-width: 760px; margin: 0 auto; padding: 14px 24px; display: flex; justify-content: space-between;
+    align-items: center; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .bar a { text-transform: none; letter-spacing: 0; font-size: 14px; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 56px; }
+  h1 { font-size: 34px; line-height: 1.2; font-weight: 600; margin: 0 0 10px; letter-spacing: -.01em; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 28px; padding-bottom: 24px; border-bottom: 1px solid var(--rule); }
+  .toc { margin: 0 0 36px; padding: 0; list-style: none; columns: 2; column-gap: 32px; font-size: 15px; }
+  .toc li { margin: 0 0 6px; break-inside: avoid; }
+  .toc a { color: var(--text); text-decoration: none; }
+  .toc a:hover { color: var(--accent); }
+  .toc .n, h2 .n { font-variant-numeric: tabular-nums; margin-right: 8px; }
+  h2 { font-size: 20px; font-weight: 600; margin: 36px 0 10px; scroll-margin-top: 16px; }
+  /* one button in the lower right corner, always there, back to the contents */
+  .up { position: fixed; right: 18px; bottom: 18px; width: 44px; height: 44px; border-radius: 22px;
+    display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 20px;
+    color: var(--muted); background: var(--band); border: 1px solid var(--rule);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .08); }
+  .up:hover { color: var(--accent); }
+  p { margin: 0 0 14px; text-align: left; hyphens: auto; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin: 0 0 8px; text-align: left; hyphens: auto; }
+  a { color: var(--accent); }
+  footer { border-top: 1px solid var(--rule); margin-top: 40px; padding-top: 18px; color: var(--muted); font-size: 14px; }
+  .docs { list-style: none; padding: 0; margin: 24px 0 0; font-size: 18px; }
+  .docs li { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  @media (max-width: 560px) { h1 { font-size: 28px; } .toc { columns: 1; } main { padding-top: 28px; } }
+  @media print { header, .toc, .up { display: none; } body { font-size: 12pt; } a { color: inherit; } }
+</style>
+</head>
+<body>
+<header><div class="bar sans"><span>MauiMe</span><a href="terms-en.html" lang="en">In English</a></div></header>
+<main>
+<h1>Kasutustingimused</h1>
+<p class="meta sans">Viimati uuendatud: 1. jaanuar 2027. Kehtiv on eestikeelne versioon.</p>
+<ol class="toc sans" id="toc">
+<li><a href="#s1"><span class="n">1.</span>Kokkulepe</a></li>
+<li><a href="#s2"><span class="n">2.</span>Mis on MauiMe</a></li>
+<li><a href="#s3"><span class="n">3.</span>Sinu andmed, import, eksport ja vastutus</a></li>
+<li><a href="#s4"><span class="n">4.</span>Kasutusõigus</a></li>
+<li><a href="#s5"><span class="n">5.</span>Tasuta päevad ja ost</a></li>
+<li><a href="#s6"><span class="n">6.</span>Äpipoed</a></li>
+<li><a href="#s7"><span class="n">7.</span>Saadavus ja muudatused</a></li>
+<li><a href="#s8"><span class="n">8.</span>Vastutuse piiramine</a></li>
+<li><a href="#s9"><span class="n">9.</span>Kasutamise lõpetamine</a></li>
+<li><a href="#s10"><span class="n">10.</span>Kohaldatav õigus</a></li>
+<li><a href="#s11"><span class="n">11.</span>Tingimuste muutmine</a></li>
+<li><a href="#s12"><span class="n">12.</span>Kontakt</a></li>
+</ol>
+<h2 id="s1"><span class="n">1.</span>Kokkulepe</h2>
+<p>Need tingimused on sinu ja MauiMe pakkuja EditMi OÜ (registrikood 14207236, Tartu, Eesti) vaheline kokkulepe. Äppi kasutades nõustud nende tingimuste ja privaatsuspoliitikaga.</p>
+<h2 id="s2"><span class="n">2.</span>Mis on MauiMe</h2>
+<p>MauiMe on isiklik abiline meeleolu, eelarve ja eesmärkide jaoks. Saad jälgida oma meeleolu ja seda, kuidas see ajas muutub, planeerida kuu eelarvet ja näha, palju jääb kulutada või investeerida, ning võtta fookusesse oma päeva, nädala, kuu ja aasta eesmärgid. Äpp näitab sinu sisestatud andmete põhjal statistikat: graafikuid, keskmisi, trende ja saavutusi.</p>
+<p>MauiMe ei anna meditsiinilist, psühholoogilist ega finantsnõu ega pane diagnoosi. Statistika peegeldab ainult seda, mida sa ise oled äppi sisestanud.</p>
+<h2 id="s3"><span class="n">3.</span>Sinu andmed, import, eksport ja vastutus</h2>
+<p>Sinu andmed kuuluvad sulle ja on ainult selles seadmes. Uues seadmes alustab äpp tühjalt. Erinevates seadmetes andmeid automaatselt ei sünkroniseerita. Andmete viimist teise telefoni võimaldab varukoopia. Sina vastutad andmete varundamise eest. Varukoopia saad teha „Seaded → Ajalugu → Ekspordi kõik andmed” kaudu. Enne varukoopia eksporti ja importi (faili sisselugemist äppi) küsib äpp kinnitust, et see oled sina (Face ID, sõrmejälg või telefoni PIN), seega peab telefonil olema ekraanilukk. Varukoopia import on tasulises versioonis.</p>
+<p>Impordi ainult MauiMe varukoopia faile, mille päritolu sa tead. „Asenda minu andmed” kustutab enne importi sinu praegused meeleolud, rahakanded ja eesmärgid ning võtab kasutusele ka varukoopias salvestatud seaded. Arhiivid jäävad äppi alles.</p>
+<p>Arvutused (eelarve, keskmised, eesmärkide edenemine) põhinevad sinu sisestatud andmetel ja on mõeldud ülevaateks. Olulisteks otsusteks kontrolli numbreid ka ise.</p>
+<p>Tasulise versiooniga (kuutellimus või ühekordne ost) saad teha oma meeleoludest PDF-kokkuvõtte enda jaoks või jagamiseks. See võib sisaldada tundlikke andmeid, näiteks haigustunnuseid ja märkmeid. Enne faili loomist hoiatab äpp sind selle eest ja PDF tehakse alles siis, kui oled kinnitanud, et see oled sina (Face ID, sõrmejälg või telefoni PIN). Kellega PDF-i jagad, otsustad ja vastutad sina.</p>
+<p>Lisaturvalisuseks saad seadetes sisse lülitada äpi luku. Siis küsib MauiMe kinnitust (Face ID, sõrmejälg või telefoni PIN) iga kord, kui äpi avad või üle 30 sekundi pärast tagasi tuled. Kinnitamiseks kasutab äpp sinu telefoni enda lukku. Äpp ei näe ega salvesta sinu PIN-i, nägu ega sõrmejälge.</p>
+<h2 id="s4"><span class="n">4.</span>Kasutusõigus</h2>
+<p>Anname sulle isikliku ja mitte-eksklusiivse õiguse kasutada MauiMe'd oma seadmetes isiklikuks otstarbeks: esimesed 20 päeva tasuta, edasi ostu alusel (vt „Tasuta päevad ja ost”).</p>
+<p>Äpp, selle kujundus, tegelased ja ikoonid kuuluvad pakkujale. Neid ei tohi kopeerida, müüa, levitada ega äpi koodi lahti võtta, välja arvatud seadusega lubatud ulatuses.</p>
+<h2 id="s5"><span class="n">5.</span>Tasuta päevad ja ost</h2>
+<p>Esimesed 20 päeva alates äpi esimesest avamisest saad MauiMe'd kasutada tasuta ja kõigi võimalustega, välja arvatud PDF-kokkuvõte ja varukoopia import. Selle aja jooksul ei küsita makseandmeid.</p>
+<p>Edasi saad äppi kasutada kuutellimuse või ühekordse ostuga. Hinna ja tingimused näed enne ostu kinnitamist. Ostu ja makse teeb App Store või Google Play; meie sinu makseandmeid ei näe.</p>
+<p>Kuutellimus pikeneb iga kuu automaatselt, kuni tühistad selle App Store'i või Google Play tellimuste all. Pärast tühistamist saad äppi kasutada makstud kuu lõpuni ja äpp näitab sulle, mis kuupäevani. Raha tagastamine käib poe reeglite järgi.</p>
+<p>Ühekordne ost annab õiguse kasutada äppi ilma tellimuseta koos uuendustega, mida avaldame. Juba paigaldatud äpp töötab edasi ka siis, kui see poest eemaldatakse, kuid siis ei pruugi seda uude seadmesse enam paigaldada saada.</p>
+<p>Kui tasuta päevad on läbi ja ostu pole, on äpp lukus: andmeid ei saa lisada, vaadata ega varukoopiana eksportida, kuid neid ei kustutata. Need jäävad sinu seadmesse ja on ostu järel kohe tagasi. Äpi kustutamine kustutab ka andmed.</p>
+<p>Kui lõpetame äpi müügi, teatame sellest vähemalt 31 päeva ette äpi uuenduses ja poe lehel ja lõpetame kuutellimuste pikendamise. Makstud perioodi lõpuni saad äppi edasi kasutada.</p>
+<h2 id="s6"><span class="n">6.</span>Äpipoed</h2>
+<p>MauiMe on saadaval App Store'is ja Google Plays. Lisaks nendele tingimustele kehtivad selle poe tingimused, kust äpi laadisid. Pood ei vastuta äpi sisu ega toe eest.</p>
+<h2 id="s7"><span class="n">7.</span>Saadavus ja muudatused</h2>
+<p>Pakume äppi sellisena, nagu see on. Teeme kõik, et see töötaks hästi, kuid ei saa lubada, et see on alati vigadeta. Funktsioonid võivad uuendustega muutuda.</p>
+<p>Hindu võime muuta. Uus hind kehtib uutele ostudele; kuutellimuse hinnatõusust annab sulle teada pood, mis küsib vajadusel ka sinu nõusolekut.</p>
+<h2 id="s8"><span class="n">8.</span>Vastutuse piiramine</h2>
+<p>Seadusega lubatud ulatuses ei vastuta pakkuja kahju eest, mis tuleneb andmete kadumisest, ebatäpsest statistikast või äpi kasutamisest. See ei piira sinu kui tarbija seadusest tulenevaid õigusi.</p>
+<h2 id="s9"><span class="n">9.</span>Kasutamise lõpetamine</h2>
+<p>Võid äpi kasutamise igal ajal lõpetada, kustutades selle oma seadmest. Enne seda ekspordi varukoopia, kui soovid andmed alles hoida.</p>
+<p>Äpi kustutamine ei lõpeta kuutellimust: tühista see App Store'i või Google Play tellimuste all.</p>
+<h2 id="s10"><span class="n">10.</span>Kohaldatav õigus</h2>
+<p>Tingimustele kohaldatakse Eesti õigust. Kui oled tarbija mõnes teises riigis, kehtivad sinu kasuks ka sinu elukohariigi kohustuslikud tarbijakaitse sätted. Vaidluse korral võid pöörduda Tarbijavaidluste komisjoni või kohtu poole.</p>
+<h2 id="s11"><span class="n">11.</span>Tingimuste muutmine</h2>
+<p>Võime tingimusi muuta. Muudatustest anname teada äpi kaudu. Kehtiv on eestikeelne versioon; ingliskeelne versioon on tõlge.</p>
+<h2 id="s12"><span class="n">12.</span>Kontakt</h2>
+<p>EditMi OÜ, Tartu, Eesti, e-post <a href="mailto:editmi.ee@gmail.com">editmi.ee@gmail.com</a>.</p>
+<a class="up sans" href="#toc" aria-label="Tagasi sisukorra juurde" title="Tagasi sisukorra juurde">↑</a>
+<footer class="sans">EditMi OÜ · Tartu, Eesti</footer>
+</main>
+</body>
+</html>

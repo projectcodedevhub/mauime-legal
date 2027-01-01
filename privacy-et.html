@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MauiMe – Privaatsuspoliitika</title>
+<style>
+  :root { color-scheme: light dark; --text: #1f1f22; --muted: #66666d; --rule: #dcdce0; --bg: #fff;
+    --band: #f6f5f3; --accent: #9c1650; }
+  @media (prefers-color-scheme: dark) { :root { --text: #ececee; --muted: #a3a3ab; --rule: #34343a;
+    --bg: #141416; --band: #1c1c1f; --accent: #f08cb4; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.65 "Iowan Old Style", "Palatino Linotype", Palatino, Charter, Georgia, "Times New Roman", serif; }
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  header { background: var(--band); border-bottom: 1px solid var(--rule); }
+  .bar { max-width: 760px; margin: 0 auto; padding: 14px 24px; display: flex; justify-content: space-between;
+    align-items: center; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .bar a { text-transform: none; letter-spacing: 0; font-size: 14px; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 56px; }
+  h1 { font-size: 34px; line-height: 1.2; font-weight: 600; margin: 0 0 10px; letter-spacing: -.01em; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 28px; padding-bottom: 24px; border-bottom: 1px solid var(--rule); }
+  .toc { margin: 0 0 36px; padding: 0; list-style: none; columns: 2; column-gap: 32px; font-size: 15px; }
+  .toc li { margin: 0 0 6px; break-inside: avoid; }
+  .toc a { color: var(--text); text-decoration: none; }
+  .toc a:hover { color: var(--accent); }
+  .toc .n, h2 .n { font-variant-numeric: tabular-nums; margin-right: 8px; }
+  h2 { font-size: 20px; font-weight: 600; margin: 36px 0 10px; scroll-margin-top: 16px; }
+  /* one button in the lower right corner, always there, back to the contents */
+  .up { position: fixed; right: 18px; bottom: 18px; width: 44px; height: 44px; border-radius: 22px;
+    display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 20px;
+    color: var(--muted); background: var(--band); border: 1px solid var(--rule);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .08); }
+  .up:hover { color: var(--accent); }
+  p { margin: 0 0 14px; text-align: left; hyphens: auto; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin: 0 0 8px; text-align: left; hyphens: auto; }
+  a { color: var(--accent); }
+  footer { border-top: 1px solid var(--rule); margin-top: 40px; padding-top: 18px; color: var(--muted); font-size: 14px; }
+  .docs { list-style: none; padding: 0; margin: 24px 0 0; font-size: 18px; }
+  .docs li { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  @media (max-width: 560px) { h1 { font-size: 28px; } .toc { columns: 1; } main { padding-top: 28px; } }
+  @media print { header, .toc, .up { display: none; } body { font-size: 12pt; } a { color: inherit; } }
+</style>
+</head>
+<body>
+<header><div class="bar sans"><span>MauiMe</span><a href="privacy-en.html" lang="en">In English</a></div></header>
+<main>
+<h1>Privaatsuspoliitika</h1>
+<p class="meta sans">Viimati uuendatud: 1. jaanuar 2027. Kehtiv on eestikeelne versioon.</p>
+<ol class="toc sans" id="toc">
+<li><a href="#s1"><span class="n">1.</span>Lühidalt</a></li>
+<li><a href="#s2"><span class="n">2.</span>Kes vastutab</a></li>
+<li><a href="#s3"><span class="n">3.</span>Milliseid andmeid äpp hoiab</a></li>
+<li><a href="#s4"><span class="n">4.</span>Meeleolud ja enesetunne</a></li>
+<li><a href="#s5"><span class="n">5.</span>Kus andmed asuvad ja kuidas neid kaitstakse</a></li>
+<li><a href="#s6"><span class="n">6.</span>Mida äpp ei tee</a></li>
+<li><a href="#s7"><span class="n">7.</span>Varukoopia, PDF ja andmete taastamine</a></li>
+<li><a href="#s8"><span class="n">8.</span>Ostud</a></li>
+<li><a href="#s9"><span class="n">9.</span>Sinu õigused</a></li>
+<li><a href="#s10"><span class="n">10.</span>Muudatused</a></li>
+<li><a href="#s11"><span class="n">11.</span>Kontakt</a></li>
+</ol>
+<h2 id="s1"><span class="n">1.</span>Lühidalt</h2>
+<p>MauiMe hoiab kõiki sinu sisestatud andmeid ainult sinu enda seadmes. Äpil pole kontot ega serverit, me ei kogu analüütikat, ei näita reklaami ega jälgi sind. Me ei näe sinu meeleolusid, planeeritud eelarvet ega eesmärke ja ei saa neid kellelegi edasi anda.</p>
+<p>Andmed lahkuvad seadmest ainult siis, kui sa ise teed meeleolude PDF-kokkuvõtte või ekspordid varukoopia või arhiivi faili ja valid, kuhu selle salvestad.</p>
+<h2 id="s2"><span class="n">2.</span>Kes vastutab</h2>
+<p>MauiMe pakkuja on EditMi OÜ (registrikood 14207236, Tartu, Eesti).</p>
+<p>Sinu andmed on ainult sinu käes ja nende hoidja oled sina ise.</p>
+<h2 id="s3"><span class="n">3.</span>Milliseid andmeid äpp hoiab</h2>
+<p>Meeleolud: valitud meeleolu või skoor, aeg ja soovi korral märge.</p>
+<p>Eelarve: tulud ja kulud koos summa, valuuta, kategooria, nime, aja ja märkmega, sealhulgas püsitulud ja püsikulud.</p>
+<p>Eesmärgid ja ülesanded: nimi, märge, siht, päevad, meeldetuletuse aeg, edenemine päevade kaupa ning „ära tee” eesmärgi katsed.</p>
+<p>Lisaks sinu arhiivid, seaded, meeldetuletuste kellaajad ja ostu olek (millal äppi esimest korda avasid ning kas oled äpi ostnud või tellinud).</p>
+<h2 id="s4"><span class="n">4.</span>Meeleolud ja enesetunne</h2>
+<p>MauiMe-s saad soovi korral märkida ka oma enesetunnet ja kirjutada märkmeid. Valitud ikoone ja meeleoludele antud punkte kasutab MauiMe ainult selleks, et arvutada ja näidata sulle sinu meeleolude statistikat ja seda, milliseid ikoone oled kasutanud. See on vabatahtlik: äppi võid kasutada ka ainult näiteks eelarve või eesmärkide jaoks. Mida ja kui täpselt sa kirja paned, otsustad sina ise.</p>
+<p>Kui sisestad midagi oma tervise kohta, jääb see ainult sinu telefoni. MauiMe kasutab seda ainult selleks, et näidata sulle sinu enda statistikat. Meie neid andmeid ei näe, ei saa ega töötle.</p>
+<h2 id="s5"><span class="n">5.</span>Kus andmed asuvad ja kuidas neid kaitstakse</h2>
+<p>Telefonis on andmed äpi privaatses mälus, kuhu teised äpid ligi ei pääse. Kaitse oma andmeid telefoni lukuga. Kui telefonil on lukk, saad seadetes sisse lülitada ka äpi luku. Siis küsib MauiMe kinnitust (Face ID, sõrmejälg või telefoni PIN) iga kord, kui äpi avad või üle 30 sekundi pärast tagasi tuled. Kui viid andmeid äpist välja (varukoopia või PDF), küsib äpp kinnitust alati. Kinnitamiseks kasutab äpp sinu telefoni enda lukku. Äpp ei näe ega salvesta sinu PIN-i, nägu ega sõrmejälge.</p>
+<p>Sinu telefoni enda varukoopia (näiteks iCloud või Google) võib sisaldada ka MauiMe andmeid, sõltuvalt sinu telefoni seadetest. Seda varukoopiat haldab sinu telefoni või pilveteenuse pakkuja, mitte MauiMe.</p>
+<p>Äpis seadistatavad teavitused (meeleolu ja eesmärkide meeldetuletused) on kohalikud: need ajastab ja näitab sinu telefon ise. Selleks ei kasutata serverit ega internetiühendust. Äpp küsib luba ainult teavitusteks (meeldetuletused) ja Face ID kasutamiseks (äpi lukk ning PDF-i ja varukoopia kinnitus). Mõlemad on vabatahtlikud.</p>
+<h2 id="s6"><span class="n">6.</span>Mida äpp ei tee</h2>
+<p>Äpp ei saada sinu andmeid internetti, ei kasuta küpsiseid ega jälgimistööriistu, ei müü ega jaga andmeid ja ei kasuta neid reklaamiks. Äpp ei tee ise varukoopiaid ega salvesta sinu andmeid kuhugi mujale. Salvestamise, varukoopiate tegemise ja jagamise üle otsustad ning hoolitsed sina.</p>
+<h2 id="s7"><span class="n">7.</span>Varukoopia, PDF ja andmete taastamine</h2>
+<p>Meil ei ole sinu andmetest koopiat. Kui vahetad telefoni, see läheb katki või kaob, võivad andmed kaduda. Kui kustutad äpi ilma varukoopiata, kaovad andmed jäädavalt ja meie ei saa neid taastada.</p>
+<p>Andmed saad tagasi arhiivist, varukoopia failist või telefoni üldisest varukoopiast. Oleme loonud võimaluse andmed eksportida äpi Seadetes → Ajalugu all, et saaksid need tõsta ühest telefonist teise. Varukoopiat saab avada ainult MauiMe. Tasuta perioodi ajal on võimalik andmed alla laadida, kuid import funktsionaalsust saab kasutada vaid tasulises versioonis. Ainult tasulises versioonis saab alla laadida ka meeleolude kokkuvõtte PDF-ina.</p>
+<h2 id="s8"><span class="n">8.</span>Ostud</h2>
+<p>Ostud ja tellimused teeb App Store või Google Play. Pood töötleb sinu makseandmeid oma privaatsuspoliitika järgi; meie neid ei saa. Äpp küsib poest ainult seda, kas sul on kehtiv ost.</p>
+<h2 id="s9"><span class="n">9.</span>Sinu õigused</h2>
+<p>Isikuandmete kaitse üldmäärus (GDPR) annab sulle õiguse oma andmetega tutvuda, neid parandada, kustutada ja üle kanda. Kuna andmed on ainult sinu seadmes, saad neid õigusi kasutada otse äpis: kõiki andmeid näed ja muudad äpis, kustutada saad üksikuid kirjeid või kogu ajaloo („Seaded → Ajalugu”) ning eksportida saad varukoopiana. Kui äpp on pärast tasuta päevi ilma ostuta lukus, saad neid õigusi äpis kasutada pärast ostu. Kustutada saad andmed alati: äpi kustutamine kustutab kõik selle andmed seadmest.</p>
+<p>Kui kirjutad meile äpi kaudu, avab äpp sinu telefoni meiliprogrammi eeltäidetud kirjaga, mille lõpus on äpi versioon, telefoni süsteem ja keel. Need aitavad meil võimalikku probleemi kiiremini leida ja lahendada. Näed neid kirjas enne saatmist ja võid need kustutada. Kirja saadad sina ise oma meiliga; äpp ise midagi ei saada. Kasutame sinu e-posti aadressi, kirja ja neid andmeid ainult sulle vastamiseks ning kustutame need, kui küsimus on lahendatud.</p>
+<p>Kaebusega võid pöörduda Andmekaitse Inspektsiooni (<a href="https://www.aki.ee">www.aki.ee</a>) või oma elukohariigi andmekaitseasutuse poole.</p>
+<h2 id="s10"><span class="n">10.</span>Muudatused</h2>
+<p>Privaatsuspoliitika muudatustest anname teada äpi kaudu.</p>
+<p>Kehtiv on eestikeelne versioon; ingliskeelne versioon on tõlge.</p>
+<h2 id="s11"><span class="n">11.</span>Kontakt</h2>
+<p>Küsimuste korral kirjuta aadressile <a href="mailto:editmi.ee@gmail.com">editmi.ee@gmail.com</a>.</p>
+<a class="up sans" href="#toc" aria-label="Tagasi sisukorra juurde" title="Tagasi sisukorra juurde">↑</a>
+<footer class="sans">EditMi OÜ · Tartu, Eesti</footer>
+</main>
+</body>
+</html>

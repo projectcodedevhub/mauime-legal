@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MauiMe</title>
+<style>
+  :root { color-scheme: light dark; --text: #1f1f22; --muted: #66666d; --rule: #dcdce0; --bg: #fff;
+    --band: #f6f5f3; --accent: #9c1650; }
+  @media (prefers-color-scheme: dark) { :root { --text: #ececee; --muted: #a3a3ab; --rule: #34343a;
+    --bg: #141416; --band: #1c1c1f; --accent: #f08cb4; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.65 "Iowan Old Style", "Palatino Linotype", Palatino, Charter, Georgia, "Times New Roman", serif; }
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  header { background: var(--band); border-bottom: 1px solid var(--rule); }
+  .bar { max-width: 760px; margin: 0 auto; padding: 14px 24px; display: flex; justify-content: space-between;
+    align-items: center; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .bar a { text-transform: none; letter-spacing: 0; font-size: 14px; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 56px; }
+  h1 { font-size: 34px; line-height: 1.2; font-weight: 600; margin: 0 0 10px; letter-spacing: -.01em; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 28px; padding-bottom: 24px; border-bottom: 1px solid var(--rule); }
+  .toc { margin: 0 0 36px; padding: 0; list-style: none; columns: 2; column-gap: 32px; font-size: 15px; }
+  .toc li { margin: 0 0 6px; break-inside: avoid; }
+  .toc a { color: var(--text); text-decoration: none; }
+  .toc a:hover { color: var(--accent); }
+  .toc .n, h2 .n { font-variant-numeric: tabular-nums; margin-right: 8px; }
+  h2 { font-size: 20px; font-weight: 600; margin: 36px 0 10px; scroll-margin-top: 16px; }
+  /* one button in the lower right corner, always there, back to the contents */
+  .up { position: fixed; right: 18px; bottom: 18px; width: 44px; height: 44px; border-radius: 22px;
+    display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 20px;
+    color: var(--muted); background: var(--band); border: 1px solid var(--rule);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .08); }
+  .up:hover { color: var(--accent); }
+  p { margin: 0 0 14px; text-align: left; hyphens: auto; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin: 0 0 8px; text-align: left; hyphens: auto; }
+  a { color: var(--accent); }
+  footer { border-top: 1px solid var(--rule); margin-top: 40px; padding-top: 18px; color: var(--muted); font-size: 14px; }
+  .docs { list-style: none; padding: 0; margin: 24px 0 0; font-size: 18px; }
+  .docs li { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  @media (max-width: 560px) { h1 { font-size: 28px; } .toc { columns: 1; } main { padding-top: 28px; } }
+  @media print { header, .toc, .up { display: none; } body { font-size: 12pt; } a { color: inherit; } }
+</style>
+</head>
+<body>
+<header><div class="bar sans"><span>MauiMe</span></div></header>
+<main>
+<h1>MauiMe</h1>
+<ul class="docs">
+<li><a href="privacy-et.html" lang="et">Privaatsuspoliitika</a></li>
+<li><a href="privacy-en.html" lang="en">Privacy policy</a></li>
+<li><a href="terms-et.html" lang="et">Kasutustingimused</a></li>
+<li><a href="terms-en.html" lang="en">Terms of use</a></li>
+</ul>
+<footer class="sans">EditMi OÜ · Tartu, Eesti</footer>
+</main>
+</body>
+</html>
